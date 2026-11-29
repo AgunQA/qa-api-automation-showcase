@@ -1,0 +1,12 @@
+{
+  "app_version": "1.0.0",
+  "rest": {
+    "payment_service": {
+      "host": "https://example.com/payment/"
+    }
+  },
+  "auth": {
+    "device_uiid": "showcase-device-uiid",
+    "access_token": "REPLACE_WITH_MOCK_TOKEN"
+  }
+}
