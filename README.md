@@ -67,4 +67,4 @@ Details: see portfolio page / `PORTFOLIO.md` (personal downloads folder), not th
 - Email: agunguntara4@gmail.com
 - Phone: +62-815-4673-7079
 - LinkedIn: [linkedin.com/in/agun-guntara-30](https://www.linkedin.com/in/agun-guntara-30/)
-- Portfolio: open `../portfolio-agun-guntara/index.html` locally or host it
+- Portfolio: open local `portfolio-agun-guntara/index.html`, or link this repo from LinkedIn Featured
